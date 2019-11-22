@@ -1,0 +1,59 @@
+/**
+---------------------------
+Configuração de cores
+---------------------------
+*/
+$color-rgb-rgba: rgba(255, 255, 255, 1);
+$color-hex: #ffffff;
+$color-hsl-hsla: hsl(0, 0%, 100%);
+$color-hwb: hwb(0, 100%, 0%, 1);
+$color-name: white;
+$image-base64: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAN0lEQVQ4EWM8c+bMfwY8wNjYGI8sAwMTXlkiJEcNGAyByPj//3+86eDs2bN4I3M0GgdDNFIcCwD0ygp+uAXpjgAAAABJRU5ErkJggg==");
+
+/**
+---------------------------
+Configuração de fontes
+---------------------------
+ */
+$font-name2: (
+        font-family: "Fudd2 Regular",
+        files:(
+                0: (
+                        url: "/dist/fonts/Fudd2/Fudd2",
+                        weight: normal,
+                        style: normal
+                )
+          /*
+          ,1: (
+                   url: "/dist/fonts/Fudd/Fudd",
+                   weight: normal,
+                   style: normal
+           ) ...
+          */
+        ),
+        font-family-full: Tahoma
+);
+
+/*$font-name2: (
+        font-family: "Fudd2 Regular",
+        files:(
+                0: (
+                        url: "/dist/fonts/Fudd2/Fudd2",
+                        weight: normal,
+                        style: normal
+                )
+               !*
+               ,1: (
+                        url: "/dist/fonts/Fudd/Fudd",
+                        weight: normal,
+                        style: normal
+                ) ...
+               *!
+        ),
+        font-family-full: Tahoma
+);*/
+
+$fonts: (
+        'classname': $font-name
+        /* ,'classname2': $font-name2 */
+);
