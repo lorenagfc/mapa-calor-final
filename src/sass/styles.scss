@@ -2,15 +2,15 @@
 @import "mixin";
 
 //Executar fontes no sistema
-@each $font, $map in $fonts {
-	@each $data in map_get($map, files) {
-		@each $url in $data {
-			@if type_of($url) == 'map' {
-				@include font-face(map_get($map, font-family), map_get($url, url), map_get($url, weight), map_get($url, style));
-			}
-		}
-	}
-	. font-#{$font} {
-		font-family: map_get($map, font-family), map_get($map, font-family-full);
-	}
-}
+//@each $font, $map in $fonts {
+//	@each $data in map_get($map, files) {
+//		@each $url in $data {
+//			@if type_of($url) == 'map' {
+//				@include font-face(map_get($map, font-family), map_get($url, url), map_get($url, weight), map_get($url, style));
+//			}
+//		}
+//	}
+//	. font-#{$font} {
+//		font-family: map_get($map, font-family), map_get($map, font-family-full);
+//	}
+//}

@@ -15,45 +15,45 @@ $image-base64: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAA
 Configuração de fontes
 ---------------------------
  */
-$font-name2: (
-        font-family: "Fudd2 Regular",
-        files:(
-                0: (
-                        url: "/dist/fonts/Fudd2/Fudd2",
-                        weight: normal,
-                        style: normal
-                )
-          /*
-          ,1: (
-                   url: "/dist/fonts/Fudd/Fudd",
-                   weight: normal,
-                   style: normal
-           ) ...
-          */
-        ),
-        font-family-full: Tahoma
-);
-
-/*$font-name2: (
-        font-family: "Fudd2 Regular",
-        files:(
-                0: (
-                        url: "/dist/fonts/Fudd2/Fudd2",
-                        weight: normal,
-                        style: normal
-                )
-               !*
-               ,1: (
-                        url: "/dist/fonts/Fudd/Fudd",
-                        weight: normal,
-                        style: normal
-                ) ...
-               *!
-        ),
-        font-family-full: Tahoma
-);*/
-
-$fonts: (
-        'classname': $font-name
-        /* ,'classname2': $font-name2 */
-);
+//$font-name2: (
+//        font-family: "Fudd2 Regular",
+//        files:(
+//                0: (
+//                        url: "/dist/fonts/Fudd2/Fudd2",
+//                        weight: normal,
+//                        style: normal
+//                )
+//          /*
+//          ,1: (
+//                   url: "/dist/fonts/Fudd/Fudd",
+//                   weight: normal,
+//                   style: normal
+//           ) ...
+//          */
+//        ),
+//        font-family-full: Tahoma
+//);
+//
+///*$font-name2: (
+//        font-family: "Fudd2 Regular",
+//        files:(
+//                0: (
+//                        url: "/dist/fonts/Fudd2/Fudd2",
+//                        weight: normal,
+//                        style: normal
+//                )
+//               !*
+//               ,1: (
+//                        url: "/dist/fonts/Fudd/Fudd",
+//                        weight: normal,
+//                        style: normal
+//                ) ...
+//               *!
+//        ),
+//        font-family-full: Tahoma
+//);*/
+//
+//$fonts: (
+//        'classname': $font-name
+//        /* ,'classname2': $font-name2 */
+//);

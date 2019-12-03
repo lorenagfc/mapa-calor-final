@@ -25,6 +25,9 @@
             crossorigin="anonymous"
     />
 
+    <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"
+            integrity="sha384-9u9lzb/hr8e14GLHe5TEOrTiH3Qtw5DX2Zw9X/g7cqj81W2McEMx5CKOszxdb8jg"
+            crossorigin="anonymous"></script>
     <!--Jquery 3.3.1-->
     <script
             src="https://code.jquery.com/jquery-3.3.1.min.js"
@@ -45,14 +48,13 @@
             crossorigin="anonymous"
     ></script>
 
-    <script src="https://momentjs.com/downloads/moment.min.js"
-            integrity="sha384-fYxN7HsDOBRo1wT/NSZ0LkoNlcXvpDpFy6WzB42LxuKAX7sBwgo7vuins+E1HCaw"
-            crossorigin="anonymous"></script>
-
-    <link rel="stylesheet" href="/dist/css/chat-workflow.css">
-    <script type="application/javascript" src="/dist/js/chat-workflow.js"></script>
+    <link rel="stylesheet" href="/dist/css/component-name.css">
+    <script type="application/javascript" src="/dist/js/component-name.js"></script>
 </head>
 <body>
-<h1>Hello World</h1>
+    <component-name></component-name>
 </body>
+<script>
+    var component_name = new ComponentName({message: 'oiii'});
+</script>
 </html>
