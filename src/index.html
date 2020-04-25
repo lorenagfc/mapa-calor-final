@@ -2,44 +2,29 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Component Name</title>
+	<title>Sou Contribuinte</title>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- Bootstrap 3.3.7 -->
-    <link
-            rel="stylesheet"
-            href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
-            integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
-            crossorigin="anonymous"
-    />
-    <link
-            rel="stylesheet"
-            href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css"
-            integrity="sha384-rHyoN1iRsVXV4nD0JutlnGaslCJuC7uwjduW9SVrLvRYooPp2bWYgmgJQIXwl/Sp"
-            crossorigin="anonymous"
-    />
+
+	<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet">
+
+   
     <!-- FontAwesome 5.8.1-->
     <link
             rel="stylesheet"
             href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
             integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf"
             crossorigin="anonymous"
-    />
-
-    <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"
-            integrity="sha384-9u9lzb/hr8e14GLHe5TEOrTiH3Qtw5DX2Zw9X/g7cqj81W2McEMx5CKOszxdb8jg"
-            crossorigin="anonymous"></script>
-    <!--Jquery 3.3.1-->
+	/>
+	
     <script
             src="https://code.jquery.com/jquery-3.3.1.min.js"
             integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8="
             crossorigin="anonymous"
-    ></script>
-    <!--Bootstrap 3.3.7-->
-    <script
-            src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"
-            integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa"
-            crossorigin="anonymous"
-    ></script>
+	></script>
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
 
     <!--Axios 0.19.0-->
     <script
@@ -48,13 +33,219 @@
             crossorigin="anonymous"
     ></script>
 
-    <link rel="stylesheet" href="/dist/css/component-name.css">
-    <script type="application/javascript" src="/dist/js/component-name.js"></script>
+    <link rel="stylesheet" href="/dist/css/style.css">
+    <script type="application/javascript" src="/dist/js/script.js"></script>
 </head>
 <body>
-    <component-name></component-name>
+	<header class="main-header" style="background: url('../dist/images/header-bg-2.png'); background-position: center; background-size: cover;">
+		<nav class="navbar navbar-default" role="navigation">
+			<!-- Brand and toggle get grouped for better mobile display -->
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
+					<span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+				<!-- <a class="navbar-brand" href="#">Title</a> -->
+			</div>
+		
+			<!-- Collect the nav links, forms, and other content for toggling -->
+			<div class="collapse navbar-collapse navbar-ex1-collapse">
+				<ul class="nav navbar-nav">
+					<li><a href="#">INÍCIO</a></li>
+					<li><a href="#">PROJETOS</a></li>
+					<li><a href="#">SOU CONTRIBUINTE</a></li>
+					<li><a href="#">INSCREVA SUA ENTIDADE</a></li>
+				</ul>
+			</div><!-- /.navbar-collapse -->
+		</nav>
+		<section class="container">
+			<div class="content">
+				<h1>Sou<br>Contribuinte</h1>
+				<h6>Com o objetivo de ajudar na sustentação financeira das entidades filantrópicas, a Campanha Sou Contribuinte permite a divulgação do trabalho e a captação de recurso das entidades filantrópicas participantes.</h6>
+				<button type="button" class="btn button-blue">OS PROJETOS</button>
+				<button type="button" class="btn button-green">SOU CONTRIBUINTE</button>
+			</div>
+		</section>
+	</header>
+	<section class="main-content">
+		<section class="container">
+			<div class="content-item">
+				<div class="title">
+					<h3>PROJETOS</h3>
+				</div>
+				<div class="items">
+					<div class="item">
+						<div class="image"><img src="#"/></div>
+						<div class="left">
+							<span class="title">
+								ADEFIS
+							</span>
+							<span class="subtitle">
+								SANTA CRUZ DO RIO PARDO / SP
+							</span>
+							<div class="description">
+								Lorem ipsum dolor sit amet, consectetur 
+								adipiscing elit, sed do eiusmod tempor 
+								incididunt ut labore et dolore magna aliqua. 
+							</div>
+						</div>
+						<div class="right">
+							<span class="value">R$ 40.000,00</span>
+							<span class="subtitle">ARRECADADOS</span>
+							<span class="days-left">40 DIAS</span>
+							<span class="subtitle">DIAS RESTANTES</span>
+							<button class="btn button-blue button-quero-ajudar">QUERO AJUDAR</button>
+						</div>
+						<div class="progress"></div>
+					</div>
+					<div class="item">
+						<div class="image"><img src="#"/></div>
+						<div class="left">
+							<span class="title">
+								ADEFIS
+							</span>
+							<span class="subtitle">
+								SANTA CRUZ DO RIO PARDO / SP
+							</span>
+							<div class="description">
+								Lorem ipsum dolor sit amet, consectetur 
+								adipiscing elit, sed do eiusmod tempor 
+								incididunt ut labore et dolore magna aliqua. 
+							</div>
+						</div>
+						<div class="right">
+							<span class="value">R$ 40.000,00</span>
+							<span class="subtitle">ARRECADADOS</span>
+							<span class="days-left">40 DIAS</span>
+							<span class="subtitle">DIAS RESTANTES</span>
+							<button class="btn button-blue button-quero-ajudar">QUERO AJUDAR</button>
+						</div>
+						<div class="progress"></div>
+					</div>
+					<div class="item">
+						<div class="image"><img src="#"/></div>
+						<div class="left">
+							<span class="title">
+								ADEFIS
+							</span>
+							<span class="subtitle">
+								SANTA CRUZ DO RIO PARDO / SP
+							</span>
+							<div class="description">
+								Lorem ipsum dolor sit amet, consectetur 
+								adipiscing elit, sed do eiusmod tempor 
+								incididunt ut labore et dolore magna aliqua. 
+							</div>
+						</div>
+						<div class="right">
+							<span class="value">R$ 40.000,00</span>
+							<span class="subtitle">ARRECADADOS</span>
+							<span class="days-left">40 DIAS</span>
+							<span class="subtitle">DIAS RESTANTES</span>
+							<button class="btn button-blue button-quero-ajudar">QUERO AJUDAR</button>
+						</div>
+						<div class="progress"></div>
+					</div>
+					<div class="item">
+						<div class="image"><img src="#"/></div>
+						<div class="left">
+							<span class="title">
+								ADEFIS
+							</span>
+							<span class="subtitle">
+								SANTA CRUZ DO RIO PARDO / SP
+							</span>
+							<div class="description">
+								Lorem ipsum dolor sit amet, consectetur 
+								adipiscing elit, sed do eiusmod tempor 
+								incididunt ut labore et dolore magna aliqua. 
+							</div>
+						</div>
+						<div class="right">
+							<span class="value">R$ 40.000,00</span>
+							<span class="subtitle">ARRECADADOS</span>
+							<span class="days-left">40 DIAS</span>
+							<span class="subtitle">DIAS RESTANTES</span>
+							<button class="btn button-blue button-quero-ajudar">QUERO AJUDAR</button>
+						</div>
+						<div class="progress"></div>
+					</div>
+				</div>
+				<div class="show-more">
+					<button type="button" class="btn button-blue">MOSTRAR MAIS PROJETOS</button>
+				</div>
+			</div>
+			<div class="content-item">
+				<div class="title">
+					<h3>O SOU CONTRIBUINTE</h3>
+				</div>
+				<div class="sou-contribuinte">
+					<div class="logo" style="background: url('../dist/images/logo.jpg'); background-position: center; background-size: contain;">&nbsp;</div>
+					<div class="text">
+						Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do 
+						eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut 
+						enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+						nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in 
+						reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+						pariatur. Excepteur sint occaecat cupidatat non proident, sunt in 
+						culpa qui officia deserunt mollit anim id est laborum.
+						<br><br>
+						Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do 
+						eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut 
+						enim ad minim veniam, quis nostrud exercitation.
+					</div>
+				</div>
+			</div>
+			<div class="content-item">
+				<div class="title" style="margin-top: 15px;">
+					<h3>INSCREVA SUA ENTIDADE</h3>
+				</div>
+				<div class="inscrever-entidade">
+					<div class="left">
+						<form action="">
+							<div class="input-row">
+								<label>NOME DA ENTIDADE</label>
+								<input type="text" name="" id="input" class="form-control" value="" required="required" pattern="" title="">
+							</div>
+							<div class="input-row">
+								<label>CIDADE</label>
+								<input type="text" name="" id="input" class="form-control" value="" required="required" pattern="" title="">
+							</div>
+							<div class="input-row">
+								<label>NOME DO RESPONSÁVEL</label>
+								<input type="text" name="" id="input" class="form-control" value="" required="required" pattern="" title="">
+							</div>
+							<div class="input-row">
+								<label>EMAIL</label>
+								<input type="text" name="" id="input" class="form-control" value="" required="required" pattern="" title="">
+							</div>
+							<button type="button" class="btn button-blue">ENVIAR INFORMAÇÕES</button>
+						</form>
+					</div>
+					<div class="right">
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+	</section>
+	<footer class="main-footer">
+		<div class="container">
+			<div class="logo" style="background: url('../dist/images/logo.jpg'); background-position: center; background-size: contain;">&nbsp;</div>
+			<ul>
+				<li><a href="">Início</a></li>
+				<li><a href="">Projetos</a></li>
+				<li><a href="">Sou Contribuinte</a></li>
+				<li><a href="">Inscreva sua entidade</a></li>
+			</ul>
+			<div class="div-quero-doar">
+				<button type="button" class="btn button-blue">QUERO DOAR</button>
+			</div>
+		</div>
+	</footer>
 </body>
-<script>
-    var component_name = new ComponentName({message: 'oiii'});
-</script>
+
 </html>

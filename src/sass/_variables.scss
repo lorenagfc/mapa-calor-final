@@ -10,6 +10,18 @@ $color-hwb: hwb(0, 100%, 0%, 1);
 $color-name: white;
 $image-base64: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAN0lEQVQ4EWM8c+bMfwY8wNjYGI8sAwMTXlkiJEcNGAyByPj//3+86eDs2bN4I3M0GgdDNFIcCwD0ygp+uAXpjgAAAABJRU5ErkJggg==");
 
+
+$color-blue: #3a87a5;
+$color-blue-darker: #326e86;
+$color-green: #3aa54e;
+$color-green-darker: #2d7e3b;
+$text-shadow: 0px 0px 5px rgba(0,0,0,0.1); 
+$border-title-color: #4a4a4a;
+$color-text-grey: #4a4a4a;
+
+$mobile-res: 800px;
+$xl-res: 1537px;
+
 /**
 ---------------------------
 Configuração de fontes
