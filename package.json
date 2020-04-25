@@ -2,7 +2,12 @@
   "name": "component-name",
   "version": "1.0.0",
   "description": "",
-  "main": "src/js/main.js",
+  "main": "dist/component-name.umd.js",
+  "module": "dist/component-name.esm.js",
+  "unpkg": "dist/component-name.min.js",
+  "browser": {
+    "./sfc": "src/js/main.js"
+  },
   "scripts": {
     "start": "browser-sync start --server \"www\" --files \"www\" --single",
     "dev": "npm run development",
@@ -10,7 +15,11 @@
     "watch": "npm run development -- --watch",
     "hot": "cross-env NODE_ENV=development node_modules/webpack-dev-server/bin/webpack-dev-server.js --inline --hot --config=node_modules/laravel-mix/setup/webpack.config.js",
     "prod": "npm run production",
-    "production": "cross-env NODE_ENV=production node_modules/webpack/bin/webpack.js --no-progress --hide-modules --config=node_modules/laravel-mix/setup/webpack.config.js"
+    "production": "cross-env NODE_ENV=production node_modules/webpack/bin/webpack.js --no-progress --hide-modules --config=node_modules/laravel-mix/setup/webpack.config.js",
+    "build": "npm run build:umd & npm run build:es & npm run build:unpkg",
+    "build:umd": "rollup --config build/rollup.config.js --format umd --file dist/component-name.umd.js",
+    "build:es": "rollup --config build/rollup.config.js --format es --file dist/component-name.esm.js",
+    "build:unpkg": "rollup --config build/rollup.config.js --format iife --file dist/component-name.min.js"
   },
   "author": "Etus",
   "license": "ISC",
@@ -35,7 +44,12 @@
     "vue-loader": "^15.7.2",
     "vue-template-compiler": "^2.6.10",
     "webpack": "^4.41.2",
-    "webpack-cli": "^3.3.10"
+    "webpack-cli": "^3.3.10",
+    "rollup": "^1.17.0",
+    "rollup-plugin-buble": "^0.19.8",
+    "rollup-plugin-commonjs": "^10.0.1",
+    "rollup-plugin-vue": "^5.0.1",
+    "vue": "^2.6.10"
   },
   "dependencies": {}
 }

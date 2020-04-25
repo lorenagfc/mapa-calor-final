@@ -6,3 +6,4 @@ mix.js('src/js/main.js', 'www/dist/js/script.js')
     .copy('src/fonts', 'www/dist/fonts', false)
     .copy('src/images', 'www/dist/images', false)
     .disableNotifications();
+
