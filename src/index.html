@@ -1,60 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Component Boleto</title>
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"/>
-    <link rel="stylesheet" href="https://front.etus.com.br/dist/css/app.v1.3.css?v=3.0.02" type="text/css">
-    <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
-    <script src="https://unpkg.com/axios@0.19.0/dist/axios.min.js"></script>
-    <link rel="stylesheet" href="/dist/css/component-boleto.css">
-    <script type="application/javascript" src="/dist/js/component-boleto.js"></script>
+	<meta charset="UTF-8">
+	<title>Component Name</title>
+
+	<!-- Bootstrap 3.3.7 -->
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"/>
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css"/>
+	<!-- FontAwesome 5.8.1-->
+	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"/>
+
+	<script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
+	<!--Jquery 3.3.1-->
+	<script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+	<!--Bootstrap 3.3.7-->
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+	<!--Axios 0.19.0-->
+	<script src="https://unpkg.com/axios@0.19.0/dist/axios.min.js"></script>
+
+	<link rel="stylesheet" href="/dist/css/component-name.css">
+	<script type="application/javascript" src="/dist/js/component-name.js"></script>
 </head>
 <body>
-<component-boleto></component-boleto>
-<style>
-	body{
-		background: #f1f1f1;
-	}
-    .center {
-        background: white;
-        width: 30vw;
-        margin: 10vh auto;
-        padding: 20px;
-        color: #4b4b4b;
-        text-align: center;
-        border-radius: 6px;
-        height: 54vh;
-        border: 1px solid #dfdfdf;
-    }
-
-    .center a {
-		padding: 20px;
-		border: 1px solid #616161;
-		background: #177a99;
-		color: white;
-		font-size: 20px;
-		border-radius: 6px;
-		margin-top: 30px;
-		text-transform: uppercase;
-		font-weight: bold;
-		display: block;
-		text-decoration: none;
-	}
-</style>
-<div class="center">
-    <h2>Agendamento Completo para 50 Perfis</h2>
-    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi dolorum ea harum ipsam natus. Aliquid, aperiam
-        culpa, cum dicta distinctio dolorem facere nulla odio omnis optio rem repellat repudiandae voluptatum?</p>
-    <br><br>
-    <h1>R$ 99,00</h1>
-    <a href="#" class="v-buttom-boleto" onclick="boleto.show = true" v-buttom-boleto="true">comprar agora</a>
-</div>
+<component-name></component-name>
 </body>
 <script>
-    window.boleto = new ComponentBoleto({
-        user: 1,
-        payment: 1
-    });
+	var component_name = new ComponentName({message: 'oiii'});
 </script>
 </html>

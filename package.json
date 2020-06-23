@@ -9,7 +9,7 @@
     "./sfc": "src/js/main.js"
   },
   "scripts": {
-    "start": "npx browser-sync start --server \"www\" --files \"www\" --single",
+    "start": "browser-sync start --server \"www\" --files \"www\" --single",
     "dev": "npm run development",
     "development": "cross-env NODE_ENV=development node_modules/webpack/bin/webpack.js --progress --hide-modules --config=node_modules/laravel-mix/setup/webpack.config.js",
     "watch": "npm run development -- --watch",
