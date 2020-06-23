@@ -1,16 +1,72 @@
 @import "variables";
 @import "mixin";
 
-//Executar fontes no sistema
-//@each $font, $map in $fonts {
-//	@each $data in map_get($map, files) {
-//		@each $url in $data {
-//			@if type_of($url) == 'map' {
-//				@include font-face(map_get($map, font-family), map_get($url, url), map_get($url, weight), map_get($url, style));
-//			}
-//		}
-//	}
-//	. font-#{$font} {
-//		font-family: map_get($map, font-family), map_get($map, font-family-full);
-//	}
-//}
+.component-boleto{
+
+  .boleto-info {
+    text-align: center;
+    height: 50px;
+    font-size: 15px;
+  }
+  .col-nm-np {
+    padding: 0 5px;
+  }
+  .boleto-total {
+    font-size: 14px;
+  }
+
+  .boleto-total span {
+    color: #428bca;
+    font-size: 16px;
+  }
+
+  .title-boleto {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .box-boleto input {
+    height: 55px;
+    border-radius: 6px;
+  }
+
+  .overlay-boleto {
+    background: rgba(0, 0, 0, 0.95);
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    position: fixed;
+    left: 0;
+    z-index: 99998;
+  }
+
+  .box-boleto {
+    position: fixed;
+    z-index: 99999;
+    color: white;
+    width: 30vw;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+  }
+  .label-dados {
+    margin: 0px 0 10px;
+  }
+  .box-boleto input[type="radio"] {
+    height: inherit;
+  }
+  .col-nm-np.text-center label {
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  a.boleto-continuar.btn.btn-default {
+    background: #3e83bd;
+    font-size: 20px;
+    text-align: center;
+    display: block;
+    color: white;
+    height: 80px;
+    border-radius: 6px;
+    border: none;
+    padding-top: 25px;
+  }
+}
